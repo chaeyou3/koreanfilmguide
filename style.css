@@ -1,0 +1,203 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    word-break: keep-all;
+}
+
+body {
+    height: 100vh;
+    background: white;
+    font-family: sans-serif;
+    overflow: hidden;
+}
+
+section {
+    position: absolute;
+    width: 35vw;
+    height: 20vh;
+}
+
+section p {
+    font-family: "명조";
+    font-weight: 900;
+    font-size: 14vh;
+    line-height: 1;
+    letter-spacing: 1vw;
+    color: black;
+    white-space: nowrap;
+}
+
+
+.t1 {
+    top: 2vh;
+    left: 0;
+    text-align: left;
+}
+
+.t3 {
+    top: 42vh;
+    left: 0;
+    text-align: left;
+}
+
+.t5 {
+    top: 82vh;
+    left: 0;
+    text-align: left;
+}
+
+/* 오른쪽 제목 */
+.t2 {
+    top: 22vh;
+    right: 0;
+    text-align: right;
+}
+
+.t4 {
+    top: 62vh;
+    right: 0;
+    text-align: right;
+}
+
+/* 영화 목록 전체 */
+.movie-list {
+    position: absolute;
+    left: 35vw;
+    width: 65vw;
+    height: 20vh;
+    padding: 8px;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+
+    overflow: hidden;
+}
+
+.g2,
+.g4 {
+    left: 0;
+}
+
+.g1 { top: 0; }
+.g2 { top: 20vh; }
+.g3 { top: 40vh; }
+.g4 { top: 60vh; }
+.g5 { top: 80vh; }
+
+.movie-column {
+    min-width: 0;
+    height: 100%;
+    padding: 8px;
+
+    background: black;
+    color: white;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.movie-column p {
+    margin-bottom: 5px;
+    color: white;
+    font-size: 11px;
+    line-height: 1.5;
+    white-space: normal;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        height: auto;
+        min-height: 150vh;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    /* 장르 제목 */
+    section {
+        position: absolute;
+        width: 50vw;
+        height: 30vh;
+    }
+
+    section p {
+        font-size: 10vh;
+        letter-spacing: 2vw;
+    }
+
+
+    .t1 {
+        top: 0;
+        left: 0;
+        text-align: left;
+    }
+
+    .t3 {
+        top: 60vh;
+        left: 0;
+        text-align: left;
+    }
+
+    .t5 {
+        top: 120vh;
+        left: 0;
+        text-align: left;
+    }
+
+    .t2 {
+        top: 30vh;
+        right: 20vw;
+        left: auto;
+        text-align: right;
+    }
+
+    .t4 {
+        top: 90vh;
+        right: 20vw;
+        left: auto;
+        text-align: right;
+    }
+
+    .movie-list {
+        position: absolute;
+        left: 0;
+        width: 100vw;
+        height: 15vh;
+        padding: 2vw;
+
+        display: block;
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        writing-mode: vertical-rl;
+    }
+
+    .g1 { top: 15vh; }
+    .g2 { top: 105vh; }
+    .g3 { top: 45vh; }
+    .g4 { top: 135vh; }
+    .g5 { top: 75vh; }
+
+    .movie-column {
+        display: block;
+        width: auto;
+        height: 100%;
+        padding: 8px;
+
+        writing-mode: vertical-rl;
+        overflow: visible;
+
+        background: transparent;
+        color: black;
+    }
+
+    .movie-column p {
+        margin-right: 12px;
+        margin-bottom: 0;
+        font-size: 10px;
+        color: rgb(0, 0, 0);
+    }
+}
